@@ -1,0 +1,184 @@
+/* Font: Roboto (you will need to download and install this font if you don’t already have it)
+Dark background color (header, hero section and footer): #1F2937
+Logo text:
+Font size: 24px
+Color: #F9FAF8
+Hero section main text (“This website is awesome”):
+Font size: 48px
+Color: #F9FAF8
+Weight: 900
+Hero secondary text (“This website has some subtext…”) and header links:
+Font size: 18px
+Color: #E5E7EB
+Button and “Call to action” background color: #3882F6
+Information heading:
+Font size: 36px
+Color: #1F2937
+Weight: 900
+Quote:
+Background color: #E5E7EB
+Font size: 36px
+Color: #1F2937
+Weight: 300
+Font style: italic */
+
+* {
+  font-family: Roboto, "Open Sans", "Helvetica Neue", sans-serif;
+  margin: 2px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* header,
+.footer {
+  background-color: #1f2937;
+  color: #f9faf8;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 500;
+} */
+
+nav li {
+  text-decoration: none;
+  list-style: none;
+  display: inline-flex;
+  padding: 15px;
+}
+
+/* h1 {
+  font-size: 48px;
+  color: black;
+  font-weight: 900;
+}
+
+p {
+  font-size: 24px;
+  color: #e5e7eb;
+}
+
+button {
+  background-color: #3882f6;
+  color: white;
+  font-weight: 500;
+  border-radius: 4px;
+  padding: 4px;
+  border: none;
+}
+
+button:hover {
+  background-color: orange;
+}
+
+.random {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 50px;
+  background-color: lightcoral;
+}
+
+.random-container {
+  border: 3px dashed gray;
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  border: 1px solid blue;
+  background-color: white;
+  border-radius: 4px;
+  padding: 4px;
+  flex-grow: 1;
+}
+
+.subtext {
+  color: blue;
+  font-weight: 900;
+}
+
+blockquote {
+  background-color: #e5e7eb;
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+  text-align: center;
+  font-style: italic;
+}
+
+.cta-block {
+  display: flex;
+  background-color: #3882f6;
+  color: white;
+  align-items: start;
+  justify-content: space-between;
+  margin: 25px;
+  border-radius: 4px;
+  padding: 16px;
+  gap: 5px;
+}
+
+.cta-text h3 {
+  color: white;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.cta-text p {
+  color: white;
+  font-size: 10px;
+}
+.footer {
+  position: absolute;
+  bottom: 0;
+}   */
+
+body {
+  font-size: 24px;
+  background-color: aqua;
+  height: 100vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-header {
+  background-color: darkgray;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+.flex-nav {
+  background-color: yellow;
+  padding-top: 3rem;
+  flex: 1 1 5rem;
+}
+
+.flex-main {
+  display: flex;
+  flex: 1;
+}
+
+.flex-hero {
+  background-color: coral;
+  padding-top: 3rem;
+  flex: 3 3;
+}
+
+.flex-aside {
+  background-color: blanchedalmond;
+  padding-top: 3rem;
+  flex: 1 1 5rem;
+}
+
+.flex-footer {
+  background-color: darkgray;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
